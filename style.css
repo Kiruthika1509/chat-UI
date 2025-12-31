@@ -1,0 +1,84 @@
+body{
+  background-color: lightgoldenrodyellow;
+  padding:100px}
+.container{
+  height:500px;
+  width: 350px;
+  background-color: lightpink;
+  border-color: black;
+  border-width: 2px;
+  border-style: solid;
+  border-radius: 20px;
+   display: flex;
+  flex-direction: column;
+  overflow: hidden;
+ 
+}
+.box{
+  background-color:rgb(112, 25, 112);
+  display: flex;
+  color: white;
+  border-radius: 18px 18px 0px 0px;
+
+}
+.photo img{
+  border-radius: 50%;
+  width: 40px;
+  height:40px
+
+
+}
+h3{
+  padding-left: 5px;
+}
+img{
+  padding:10px
+}
+.one{
+ 
+ max-width: 50%;
+  padding: 8px;
+  margin: 6px 0;
+  border-radius: 12px;
+}
+ 
+
+.msg{
+  flex:1;
+  padding: 10px;
+
+}
+.left{
+  background-color: lightblue;
+  margin-right: auto;
+}
+.right{
+  background-color: lightgrey;
+  margin-left: auto;
+}
+.box2{
+  display: flex;
+  background-color: gray;
+  padding:10px;
+  margin-top: auto;
+
+}
+.box2 input{
+  border-radius: 15px;
+  padding: 6px;
+  border: none;
+  outline: none;
+  margin-left: 15px;
+  font-size: 15px;
+}
+.box2 button{
+  color: white;
+padding: 5px 10px;
+  margin-left:60px;
+  border-radius: 15px;
+  font-size: 15px;
+  cursor: pointer;
+  border: none;
+  background-color: rgb(118, 30, 118);
+ 
+}
